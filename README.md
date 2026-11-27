@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:16324F&height=170&text=Yousef%20Salah&fontColor=F8FAFC&fontSize=44&fontAlignY=42&desc=Full%20Stack%20Developer%20%7C%20Cairo%2C%20Egypt&descSize=17&descAlignY=68" width="100%" alt="Yousef Salah — Full Stack Developer based in Cairo, Egypt" />
+  <img src="./profile-banner.gif" width="100%" alt="Yousef Salah — Full Stack Developer at Digitas ME, Publicis Groupe. Interfaces, APIs, production." />
 
 **Websites, dashboards, and the systems behind them.**
 
 [LinkedIn](https://www.linkedin.com/in/yousef-salah12/) · [Email](mailto:yousefsalah1242003@gmail.com) · [Selected work](#selected-work)
 </div>
 
-## Hi, I'm Yousef
+## About me
 
 I build web applications with **React, Next.js, Node.js, and NestJS**. I like working across the whole product: the interface people use, the APIs behind it, and the deployment that keeps it running.
 
@@ -14,7 +14,7 @@ I'm currently a **Full Stack Developer at Digitas ME, part of Publicis Groupe**,
 
 I'm especially interested in **backend architecture, system design, real-time features, and polished, accessible interfaces**. I also enjoy teaching and mentoring developers.
 
-## What I work with
+## 🛠 What I work with
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS" height="48" />
@@ -68,6 +68,23 @@ Contribute to website development **as part of the Digitas ME team**, within Pub
 </details>
 
 *Client work includes team contributions. Some source repositories are private; public website links are provided where available.*
+
+## Achievements & community
+
+🏅 **Best Technical Director & Best Volunteer**  
+Recognized for my contributions at **IEEE Helwan Student Branch**.
+
+🎓 **Computer Science graduate · Very Good with Honors**  
+Helwan University, Faculty of Computers and Artificial Intelligence · 2025.
+
+⚖️ **Modifier 7 competition judge**  
+Contributed to evaluating participants as a competition judge.
+
+👨‍🏫 **Teaching & mentoring**  
+Coding Instructor at **iSchool** (Mar 2024–Jul 2025); led web and mobile tracks and mentored developers at **IEEE HSB** (2023–2025).
+
+🌍 **Production work across industries**  
+Travel, education, local commerce, destination websites, and biotechnology — including Arabic RTL and multilingual experiences.
 
 ## Experience
 
