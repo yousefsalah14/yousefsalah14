@@ -1,115 +1,149 @@
 <div align="center">
-  <img src="./profile-banner.gif" width="100%" alt="Yousef Salah — Full Stack Developer at Digitas ME, Publicis Groupe. Interfaces, APIs, production." />
+<img src="./profile-banner.gif" width="100%" alt="Yousef Salah — Full Stack Developer at Digitas ME, Publicis Groupe. Interfaces, APIs, production." />
 
-**Websites, dashboards, and the systems behind them.**
+### Websites, dashboards, and the systems behind them.
 
-[LinkedIn](https://www.linkedin.com/in/yousef-salah12/) · [Email](mailto:yousefsalah1242003@gmail.com) · [Selected work](#selected-work)
+<a href="https://www.linkedin.com/in/yousef-salah12/"><img src="https://img.shields.io/badge/LinkedIn-Connect-38BDF8?style=for-the-badge&labelColor=0B1220" alt="Connect on LinkedIn" /></a>
+<a href="mailto:yousefsalah1242003@gmail.com"><img src="https://img.shields.io/badge/Email-Let%27s_talk-A78BFA?style=for-the-badge&labelColor=0B1220" alt="Email Yousef" /></a>
+<a href="#selected-work"><img src="https://img.shields.io/badge/Explore-Selected_work-34D399?style=for-the-badge&labelColor=0B1220" alt="Explore selected work" /></a>
+
+**Cairo, Egypt** · **Full Stack Developer** · **Digitas ME / Publicis Groupe**
 </div>
 
-## About me
+## A little about me
 
-I build web applications with **React, Next.js, Node.js, and NestJS**. I like working across the whole product: the interface people use, the APIs behind it, and the deployment that keeps it running.
+I build web applications with **React, Next.js, Node.js, and NestJS** — from the screens people use to the APIs, data, and deployments behind them.
 
-I'm currently a **Full Stack Developer at Digitas ME, part of Publicis Groupe**, contributing to the **Diriyah** and **Wadi Safar** websites. My previous work includes travel platforms, learning systems, local marketplaces, and the dashboards that support them.
+At **Digitas ME, part of Publicis Groupe**, I contribute to **Diriyah** and **Wadi Safar**. My previous work spans travel platforms, learning systems, marketplaces, and business dashboards.
 
-I'm especially interested in **backend architecture, system design, real-time features, and polished, accessible interfaces**. I also enjoy teaching and mentoring developers.
+I’m interested in **system design, backend architecture, real-time features, and thoughtful interfaces**. Teaching and mentoring have been part of my work too.
 
-## 🛠 What I work with
+## What I build with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS" height="48" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,mysql,mongodb&theme=dark" alt="Node.js, NestJS, Express, MySQL, MongoDB" height="48" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,docker,githubactions,gitlab,jest&theme=dark" alt="Git, Docker, GitHub Actions, GitLab CI/CD, Jest" height="48" />
+<img src="./skill-frontend.svg" width="49%" alt="Frontend: React, Next.js, TypeScript, Tailwind CSS" />
+<img src="./skill-backend.svg" width="49%" alt="Backend: Node.js, NestJS, Express, real-time features" />
+<br />
+<img src="./skill-data.svg" width="49%" alt="Data: MySQL, MongoDB, TypeORM, Stripe integrations" />
+<img src="./skill-delivery.svg" width="49%" alt="Delivery: Docker, CI/CD, Jest, Playwright" />
 </p>
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, TanStack Query, Redux, Zustand, Formik; responsive, multilingual, and Arabic RTL interfaces.
-- **Backend:** Node.js, NestJS, Express, REST APIs, JWT, OAuth 2.0, role-based access control, Socket.IO, WebSockets, and Server-Sent Events.
-- **Data & integrations:** MySQL, MongoDB, TypeORM, Mongoose, Sequelize, Stripe, Cloudinary, and Excel exports.
-- **Delivery & testing:** Git, Docker, GitHub Actions, GitLab CI/CD, server management, Jest, and Playwright.
-
-## Selected work
-
-### StayExpo · Corporate travel platform
-Contributed to customer interfaces, backend services, third-party integrations, and production deployments for a corporate travel platform.
-
-**React · TypeScript · Express · MongoDB · Docker · GitLab CI/CD**  
-[Visit website ↗](https://stayexpo.com/home)
-
-### Lokalmarknaden · Local producer marketplace
-Built a Swedish and English marketplace with product discovery, maps, carts, orders, and buyer, seller, and admin access.
-
-**Next.js · TypeScript · NestJS · MySQL · TypeORM · Tailwind CSS**  
-[Visit website ↗](https://lokalaproducent.se/)
-
-### Evaaz LMS · Learning platform
-Developed student, instructor, and admin workspaces for courses, schools, learner progress, competition projects, and reporting.
-
-**React · TypeScript · NestJS · MySQL · TypeORM · Socket.IO · Docker**  
-[Visit platform ↗](https://lms.evaaz.tech/)
-
-### Diriyah & Wadi Safar · Destination websites
-Contribute to website development **as part of the Digitas ME team**, within Publicis Groupe.
-
-[Diriyah ↗](https://www.diriyah.sa/ar) · [Wadi Safar ↗](https://www.wadisafar.com/en)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&theme=dark" height="40" alt="TypeScript, JavaScript, React, Next.js, Tailwind" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,mysql,mongodb&theme=dark" height="40" alt="Node.js, NestJS, Express, MySQL, MongoDB" />
+</p>
 
 <details>
-<summary><strong>More client work & public code</strong></summary>
+<summary><strong>Explore the full stack</strong></summary>
 
-- **[Evaaz WAICY](https://waicy.evaaz.com/ar):** Arabic and English program landing website with information, FAQs, and registration pathways. Next.js, React, TypeScript, Tailwind CSS.
-- **[Big Hero Academy](https://www.bigherorobotics.com/):** Contributed to the academy website and LMS. [Public course pages](https://www.bigherorobotics.com/courses).
-- **[NASBiotech](https://www.nasbiotech.de/):** Contributed to the biotechnology company website, including product information, services, and contact pages.
-- **[Evaaz Registration](https://github.com/yousefsalah14/EvaazPollFront):** Bilingual registration forms and admin tools for search, date filters, record management, and Excel exports. React, Formik, Yup, ExcelJS.
-- **Food Ordering:** A full-stack ordering project with carts, orders, authentication, and admin workflows. React, TypeScript, NestJS, MySQL, TypeORM, Stripe. [Frontend](https://github.com/yousefsalah14/food-ordering-front) · [Backend](https://github.com/yousefsalah14/food-ordering-backend).
+- **Interfaces:** TanStack Query, Redux, Zustand, Formik, HTML5, CSS3, responsive layouts, multilingual experiences and Arabic RTL.
+- **APIs & access:** REST, JWT, OAuth 2.0, role-based access, Socket.IO, WebSockets and Server-Sent Events.
+- **Data & integrations:** TypeORM, Mongoose, Sequelize, database indexing, Stripe, Cloudinary and Excel exports.
+- **Production:** Git, Docker, GitHub Actions, GitLab CI/CD, server management, Jest, Playwright, unit and integration testing.
 
 </details>
 
-*Client work includes team contributions. Some source repositories are private; public website links are provided where available.*
+## Selected work
+
+Real product screens. Click an image to explore the public website.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://stayexpo.com/home"><img src="./project-stayexpo.jpg" width="100%" alt="StayExpo — public website screenshot" /></a>
+<h3><a href="https://stayexpo.com/home">StayExpo ↗</a></h3>
+<p><sub>CORPORATE TRAVEL</sub></p>
+<p>Contributed to interfaces, backend services, integrations and production deployments.</p>
+<p><sub>React · TypeScript · Express · MongoDB</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://lokalaproducent.se/"><img src="./project-lokalmarknaden.jpg" width="100%" alt="Lokalmarknaden — public website screenshot" /></a>
+<h3><a href="https://lokalaproducent.se/">Lokalmarknaden ↗</a></h3>
+<p><sub>LOCAL MARKETPLACE</sub></p>
+<p>Built Swedish and English product discovery, carts, orders and role-based access.</p>
+<p><sub>Next.js · NestJS · MySQL · TypeORM</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.diriyah.sa/ar"><img src="./project-diriyah.jpg" width="100%" alt="Diriyah — public website screenshot" /></a>
+<h3><a href="https://www.diriyah.sa/ar">Diriyah ↗</a></h3>
+<p><sub>DESTINATION WEBSITE</sub></p>
+<p>Website development contribution as part of the Digitas ME team, Publicis Groupe.</p>
+<p><sub>Team contribution · Digitas ME</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.wadisafar.com/en"><img src="./project-wadi-safar.jpg" width="100%" alt="Wadi Safar — public website screenshot" /></a>
+<h3><a href="https://www.wadisafar.com/en">Wadi Safar ↗</a></h3>
+<p><sub>DESTINATION WEBSITE</sub></p>
+<p>Website development contribution as part of the Digitas ME team, Publicis Groupe.</p>
+<p><sub>Team contribution · Digitas ME</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://waicy.evaaz.com/ar"><img src="./project-evaaz-waicy.jpg" width="100%" alt="Evaaz WAICY — public website screenshot" /></a>
+<h3><a href="https://waicy.evaaz.com/ar">Evaaz WAICY ↗</a></h3>
+<p><sub>EDUCATION LANDING WEBSITE</sub></p>
+<p>Arabic and English program information, FAQs and registration pathways.</p>
+<p><sub>Next.js · React · TypeScript · Tailwind</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.bigherorobotics.com/"><img src="./project-big-hero.jpg" width="100%" alt="Big Hero Academy — public website screenshot" /></a>
+<h3><a href="https://www.bigherorobotics.com/">Big Hero Academy ↗</a></h3>
+<p><sub>ACADEMY WEBSITE &amp; LMS</sub></p>
+<p>Contributed to the academy website and learning management system.</p>
+<p><sub>Academy website · Public course pages</sub></p>
+</td>
+</tr>
+</table>
+
+### More full-stack work
+
+| Project | What I worked on | Explore |
+| :--- | :--- | :--- |
+| **Evaaz LMS** | Course, school, instructor and student workflows; progress, competition projects and reporting. React, NestJS, MySQL, Socket.IO. | [Platform ↗](https://lms.evaaz.tech/) |
+| **NASBiotech** | Biotechnology company website, product information and services. | [Website ↗](https://www.nasbiotech.de/) |
+| **Evaaz Registration** | Bilingual forms, admin search, date filters and Excel exports. React, Formik, Yup, ExcelJS. | [Public code ↗](https://github.com/yousefsalah14/EvaazPollFront) |
+| **Food Ordering** | Carts, orders, authentication and admin workflows. React, NestJS, MySQL, Stripe. | [Frontend](https://github.com/yousefsalah14/food-ordering-front) · [Backend](https://github.com/yousefsalah14/food-ordering-backend) |
+
+<sub>Client work includes team contributions. Some repositories are private. Screenshots show public pages captured in November 2026; live sites may change.</sub>
 
 ## Achievements & community
+
+<p>
+<img src="./achievement-ieee.svg" width="49%" alt="IEEE Helwan Student Branch: Best Technical Director and Best Volunteer" />
+<img src="./achievement-degree.svg" width="49%" alt="Helwan University, B.Sc. Computer Science, 2025: Very Good with Honors" />
+</p>
 
 [![Pull Shark x3](https://img.shields.io/badge/Pull_Shark-x3-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220)](https://github.com/yousefsalah14?achievement=pull-shark&tab=achievements)
 [![Quickdraw](https://img.shields.io/badge/Quickdraw-earned-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220)](https://github.com/yousefsalah14?achievement=quickdraw&tab=achievements)
 
-🏅 **Best Technical Director & Best Volunteer**  
-Recognized for my contributions at **IEEE Helwan Student Branch**.
+- 🏅 **IEEE HSB:** Best Technical Director and Best Volunteer; led web and mobile tracks and mentored developers (2023–2025).
+- ⚖️ **Modifier 7:** Competition judge.
+- 👨‍🏫 **iSchool:** Coding Instructor, delivering project-based programming and AI training (Mar 2024–Jul 2025).
+- 🎓 **Helwan University:** B.Sc. Computer Science, Faculty of Computers and Artificial Intelligence; Very Good with Honors (2021–2025).
 
-🎓 **Computer Science graduate · Very Good with Honors**  
-Helwan University, Faculty of Computers and Artificial Intelligence · 2025.
+## The journey so far
 
-⚖️ **Modifier 7 competition judge**  
-Contributed to evaluating participants as a competition judge.
+| When | Where | My role |
+| :--- | :--- | :--- |
+| **Aug 2026–Present** | **Digitas ME · Publicis Groupe** | **Full Stack Developer** |
+| Feb–Jul 2026 | StayExpo | Full Stack Developer · Part time |
+| Jan–Jul 2026 | Shift Up Solutions | Full Stack Developer |
+| Apr 2024–Dec 2025 | Evaaz | EdTech Developer · Remote |
+| Apr–Nov 2025 | Armstrong | Backend Developer · Remote |
 
-👨‍🏫 **Teaching & mentoring**  
-Coding Instructor at **iSchool** (Mar 2024–Jul 2025); led web and mobile tracks and mentored developers at **IEEE HSB** (2023–2025).
-
-🌍 **Production work across industries**  
-Travel, education, local commerce, destination websites, and biotechnology — including Arabic RTL and multilingual experiences.
-
-## Experience
-
-| Role | Company | Dates |
-| --- | --- | --- |
-| Full Stack Developer | **Digitas ME · Publicis Groupe** | Aug 2026–Present |
-| Full Stack Developer · Part time | StayExpo | Feb–Jul 2026 |
-| Full Stack Developer | Shift Up Solutions | Jan–Jul 2026 |
-| EdTech Developer · Remote | Evaaz | Apr 2024–Dec 2025 |
-| Backend Developer · Remote | Armstrong | Apr–Nov 2025 |
-
-<details>
-<summary><strong>Education, teaching & community</strong></summary>
-
-- **B.Sc. Computer Science**, Helwan University, Faculty of Computers and Artificial Intelligence — 2021–2025; Very Good with Honors.
-- **Coding Instructor, iSchool** — Mar 2024–Jul 2025. Project-based programming and AI training.
-- **IEEE Helwan Student Branch** — Web Volunteer, Director and Webmaster, 2023–2025. Led web and mobile tracks, mentored developers, and judged Modifier 7. Best Technical Director and Best Volunteer awards.
-- **Languages:** Arabic (native), English (very good).
-
-</details>
+**Languages:** Arabic (native) · English (very good)
 
 ---
 
-Have a website, dashboard, or full-stack product in mind?  
-Reach me at **[yousefsalah1242003@gmail.com](mailto:yousefsalah1242003@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/yousef-salah12/)**.
+<div align="center">
+
+### Have something in mind?
+
+A website, dashboard, marketplace, or learning platform — I'd like to hear about it.
+
+**[Email me](mailto:yousefsalah1242003@gmail.com)** · **[Connect on LinkedIn](https://www.linkedin.com/in/yousef-salah12/)**
+
+</div>
