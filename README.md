@@ -21,11 +21,11 @@ I’m interested in **system design, backend architecture, real-time features, a
 ## What I build with
 
 <p>
-<img src="./skill-frontend.svg" width="49%" alt="Frontend: React, Next.js, TypeScript, Tailwind CSS" />
-<img src="./skill-backend.svg" width="49%" alt="Backend: Node.js, NestJS, Express, real-time features" />
+<img src="./skill-frontend.svg" width="400" alt="Frontend: React, Next.js, TypeScript, Tailwind CSS" />
+<img src="./skill-backend.svg" width="400" alt="Backend: Node.js, NestJS, Express, real-time features" />
 <br />
-<img src="./skill-data.svg" width="49%" alt="Data: MySQL, MongoDB, TypeORM, Stripe integrations" />
-<img src="./skill-delivery.svg" width="49%" alt="Delivery: Docker, CI/CD, Jest, Playwright" />
+<img src="./skill-data.svg" width="400" alt="Data: MySQL, MongoDB, TypeORM, Stripe integrations" />
+<img src="./skill-delivery.svg" width="400" alt="Delivery: Docker, CI/CD, Jest, Playwright" />
 </p>
 
 <p align="center">
@@ -47,56 +47,48 @@ I’m interested in **system design, backend architecture, real-time features, a
 
 Real product screens. Click an image to explore the public website.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://stayexpo.com/home"><img src="./project-stayexpo.jpg" width="100%" alt="StayExpo — public website screenshot" /></a>
+<a href="https://stayexpo.com/home"><img src="./project-stayexpo.jpg" width="700" alt="StayExpo — public website screenshot" /></a>
 <h3><a href="https://stayexpo.com/home">StayExpo ↗</a></h3>
 <p><sub>CORPORATE TRAVEL</sub></p>
 <p>Contributed to interfaces, backend services, integrations and production deployments.</p>
 <p><sub>React · TypeScript · Express · MongoDB</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://lokalaproducent.se/"><img src="./project-lokalmarknaden.jpg" width="100%" alt="Lokalmarknaden — public website screenshot" /></a>
+<br />
+
+<a href="https://lokalaproducent.se/"><img src="./project-lokalmarknaden.jpg" width="700" alt="Lokalmarknaden — public website screenshot" /></a>
 <h3><a href="https://lokalaproducent.se/">Lokalmarknaden ↗</a></h3>
 <p><sub>LOCAL MARKETPLACE</sub></p>
 <p>Built Swedish and English product discovery, carts, orders and role-based access.</p>
 <p><sub>Next.js · NestJS · MySQL · TypeORM</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.diriyah.sa/ar"><img src="./project-diriyah.jpg" width="100%" alt="Diriyah — public website screenshot" /></a>
+<br />
+
+<a href="https://www.diriyah.sa/ar"><img src="./project-diriyah.jpg" width="700" alt="Diriyah — public website screenshot" /></a>
 <h3><a href="https://www.diriyah.sa/ar">Diriyah ↗</a></h3>
 <p><sub>DESTINATION WEBSITE</sub></p>
 <p>Website development contribution as part of the Digitas ME team, Publicis Groupe.</p>
 <p><sub>Team contribution · Digitas ME</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://www.wadisafar.com/en"><img src="./project-wadi-safar.jpg" width="100%" alt="Wadi Safar — public website screenshot" /></a>
+<br />
+
+<a href="https://www.wadisafar.com/en"><img src="./project-wadi-safar.jpg" width="700" alt="Wadi Safar — public website screenshot" /></a>
 <h3><a href="https://www.wadisafar.com/en">Wadi Safar ↗</a></h3>
 <p><sub>DESTINATION WEBSITE</sub></p>
 <p>Website development contribution as part of the Digitas ME team, Publicis Groupe.</p>
 <p><sub>Team contribution · Digitas ME</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://waicy.evaaz.com/ar"><img src="./project-evaaz-waicy.jpg" width="100%" alt="Evaaz WAICY — public website screenshot" /></a>
+<br />
+
+<a href="https://waicy.evaaz.com/ar"><img src="./project-evaaz-waicy.jpg" width="700" alt="Evaaz WAICY — public website screenshot" /></a>
 <h3><a href="https://waicy.evaaz.com/ar">Evaaz WAICY ↗</a></h3>
 <p><sub>EDUCATION LANDING WEBSITE</sub></p>
 <p>Arabic and English program information, FAQs and registration pathways.</p>
 <p><sub>Next.js · React · TypeScript · Tailwind</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://www.bigherorobotics.com/"><img src="./project-big-hero.jpg" width="100%" alt="Big Hero Academy — public website screenshot" /></a>
+<br />
+
+<a href="https://www.bigherorobotics.com/"><img src="./project-big-hero.jpg" width="700" alt="Big Hero Academy — public website screenshot" /></a>
 <h3><a href="https://www.bigherorobotics.com/">Big Hero Academy ↗</a></h3>
 <p><sub>ACADEMY WEBSITE &amp; LMS</sub></p>
 <p>Contributed to the academy website and learning management system.</p>
 <p><sub>Academy website · Public course pages</sub></p>
-</td>
-</tr>
-</table>
+<br />
+
 
 ### More full-stack work
 
@@ -112,8 +104,8 @@ Real product screens. Click an image to explore the public website.
 ## Achievements & community
 
 <p>
-<img src="./achievement-ieee.svg" width="49%" alt="IEEE Helwan Student Branch: Best Technical Director and Best Volunteer" />
-<img src="./achievement-degree.svg" width="49%" alt="Helwan University, B.Sc. Computer Science, 2025: Very Good with Honors" />
+<img src="./achievement-ieee.svg" width="400" alt="IEEE Helwan Student Branch: Best Technical Director and Best Volunteer" />
+<img src="./achievement-degree.svg" width="400" alt="Helwan University, B.Sc. Computer Science, 2025: Very Good with Honors" />
 </p>
 
 [![Pull Shark x3](https://img.shields.io/badge/Pull_Shark-x3-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220)](https://github.com/yousefsalah14?achievement=pull-shark&tab=achievements)
