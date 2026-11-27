@@ -61,6 +61,13 @@ Real product screens. Click an image to explore the public website.
 <p><sub>Next.js · NestJS · MySQL · TypeORM</sub></p>
 <br />
 
+<a href="https://lms.evaaz.tech/"><img src="./project-evaaz-lms.jpg" width="700" alt="Evaaz LMS — public Arabic sign-in screen for the learning platform" /></a>
+<h3><a href="https://lms.evaaz.tech/">Evaaz LMS ↗</a></h3>
+<p><sub>LEARNING MANAGEMENT SYSTEM · EVAAZ</sub></p>
+<p>Built frontend and backend features for courses, school and competition workflows, learner progress, and reporting. The screenshot shows the public sign-in page.</p>
+<p><sub>React · TypeScript · NestJS · MySQL · Socket.IO · Docker</sub></p>
+<br />
+
 <a href="https://www.diriyah.sa/ar"><img src="./project-diriyah.jpg" width="700" alt="Diriyah — public website screenshot" /></a>
 <h3><a href="https://www.diriyah.sa/ar">Diriyah ↗</a></h3>
 <p><sub>DESTINATION WEBSITE</sub></p>
@@ -94,7 +101,6 @@ Real product screens. Click an image to explore the public website.
 
 | Project | What I worked on | Explore |
 | :--- | :--- | :--- |
-| **Evaaz LMS** | Course, school, instructor and student workflows; progress, competition projects and reporting. React, NestJS, MySQL, Socket.IO. | [Platform ↗](https://lms.evaaz.tech/) |
 | **NASBiotech** | Biotechnology company website, product information and services. | [Website ↗](https://www.nasbiotech.de/) |
 | **Evaaz Registration** | Bilingual forms, admin search, date filters and Excel exports. React, Formik, Yup, ExcelJS. | [Public code ↗](https://github.com/yousefsalah14/EvaazPollFront) |
 | **Food Ordering** | Carts, orders, authentication and admin workflows. React, NestJS, MySQL, Stripe. | [Frontend](https://github.com/yousefsalah14/food-ordering-front) · [Backend](https://github.com/yousefsalah14/food-ordering-backend) |
@@ -123,8 +129,10 @@ Real product screens. Click an image to explore the public website.
 | **Aug 2026–Present** | **Digitas ME · Publicis Groupe** | **Full Stack Developer** |
 | Feb–Jul 2026 | StayExpo | Full Stack Developer · Part time |
 | Jan–Jul 2026 | Shift Up Solutions | Full Stack Developer |
-| Apr 2024–Dec 2025 | Evaaz | EdTech Developer · Remote |
+| Apr 2024–Dec 2025 | Evaaz | Full Stack Developer · Remote |
 | Apr–Nov 2025 | Armstrong | Backend Developer · Remote |
+
+At **Evaaz**, I built the company’s landing pages and [learning management system](https://lms.evaaz.tech/), along with digital tools for registration, reporting, and education operations.
 
 **Languages:** Arabic (native) · English (very good)
 
