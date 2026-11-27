@@ -71,6 +71,9 @@ Contribute to website development **as part of the Digitas ME team**, within Pub
 
 ## Achievements & community
 
+[![Pull Shark x3](https://img.shields.io/badge/Pull_Shark-x3-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220)](https://github.com/yousefsalah14?achievement=pull-shark&tab=achievements)
+[![Quickdraw](https://img.shields.io/badge/Quickdraw-earned-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220)](https://github.com/yousefsalah14?achievement=quickdraw&tab=achievements)
+
 🏅 **Best Technical Director & Best Volunteer**  
 Recognized for my contributions at **IEEE Helwan Student Branch**.
 
