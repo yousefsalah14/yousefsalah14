@@ -8,6 +8,8 @@
 <a href="#selected-work"><img src="https://img.shields.io/badge/Explore-Selected_work-34D399?style=for-the-badge&labelColor=0B1220" alt="Explore selected work" /></a>
 
 **Cairo, Egypt** · **Full Stack Developer** · **Digitas ME / Publicis Groupe**
+
+<a href="https://yousefsalah.com/">Portfolio</a> · <a href="https://yousefsalah.com/ar/" lang="ar">الموقع بالعربي</a>
 </div>
 
 ## A little about me
