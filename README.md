@@ -1,99 +1,95 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=180&section=header&text=Yousef%20Salah&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20(MERN)&descAlignY=55" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:16324F&height=170&text=Yousef%20Salah&fontColor=F8FAFC&fontSize=44&fontAlignY=42&desc=Full%20Stack%20Developer%20%7C%20Cairo%2C%20Egypt&descSize=17&descAlignY=68" width="100%" alt="Yousef Salah — Full Stack Developer based in Cairo, Egypt" />
+
+**Websites, dashboards, and the systems behind them.**
+
+[LinkedIn](https://www.linkedin.com/in/yousef-salah12/) · [Email](mailto:yousefsalah1242003@gmail.com) · [Selected work](#selected-work)
 </div>
 
-<div align="center">
+## Hi, I'm Yousef
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+at+Shift+Up;Backend-Focused+MERN+Engineer;Microservices+%26+System+Design;Always+Learning+%26+Building)](https://git.io/typing-svg)
+I build web applications with **React, Next.js, Node.js, and NestJS**. I like working across the whole product: the interface people use, the APIs behind it, and the deployment that keeps it running.
 
-</div>
+I'm currently a **Full Stack Developer at Digitas ME, part of Publicis Groupe**, contributing to the **Diriyah** and **Wadi Safar** websites. My previous work includes travel platforms, learning systems, local marketplaces, and the dashboards that support them.
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=yousefsalah14&label=Profile%20Views&color=58A6FF&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/yousefsalah14?label=Followers&style=for-the-badge&color=58A6FF"/>
-  <img src="https://img.shields.io/github/stars/yousefsalah14?label=Stars&style=for-the-badge&color=ffd700"/>
+I'm especially interested in **backend architecture, system design, real-time features, and polished, accessible interfaces**. I also enjoy teaching and mentoring developers.
+
+## What I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS" height="48" />
 </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,mysql,mongodb&theme=dark" alt="Node.js, NestJS, Express, MySQL, MongoDB" height="48" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,githubactions,gitlab,jest&theme=dark" alt="Git, Docker, GitHub Actions, GitLab CI/CD, Jest" height="48" />
+</p>
+
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, TanStack Query, Redux, Zustand, Formik; responsive, multilingual, and Arabic RTL interfaces.
+- **Backend:** Node.js, NestJS, Express, REST APIs, JWT, OAuth 2.0, role-based access control, Socket.IO, WebSockets, and Server-Sent Events.
+- **Data & integrations:** MySQL, MongoDB, TypeORM, Mongoose, Sequelize, Stripe, Cloudinary, and Excel exports.
+- **Delivery & testing:** Git, Docker, GitHub Actions, GitLab CI/CD, server management, Jest, and Playwright.
+
+## Selected work
+
+### StayExpo · Corporate travel platform
+Contributed to customer interfaces, backend services, third-party integrations, and production deployments for a corporate travel platform.
+
+**React · TypeScript · Express · MongoDB · Docker · GitLab CI/CD**  
+[Visit website ↗](https://stayexpo.com/home)
+
+### Lokalmarknaden · Local producer marketplace
+Built a Swedish and English marketplace with product discovery, maps, carts, orders, and buyer, seller, and admin access.
+
+**Next.js · TypeScript · NestJS · MySQL · TypeORM · Tailwind CSS**  
+[Visit website ↗](https://lokalaproducent.se/)
+
+### Evaaz LMS · Learning platform
+Developed student, instructor, and admin workspaces for courses, schools, learner progress, competition projects, and reporting.
+
+**React · TypeScript · NestJS · MySQL · TypeORM · Socket.IO · Docker**  
+[Visit platform ↗](https://lms.evaaz.tech/)
+
+### Diriyah & Wadi Safar · Destination websites
+Contribute to website development **as part of the Digitas ME team**, within Publicis Groupe.
+
+[Diriyah ↗](https://www.diriyah.sa/ar) · [Wadi Safar ↗](https://www.wadisafar.com/en)
+
+<details>
+<summary><strong>More client work & public code</strong></summary>
+
+- **[Evaaz WAICY](https://waicy.evaaz.com/ar):** Arabic and English program landing website with information, FAQs, and registration pathways. Next.js, React, TypeScript, Tailwind CSS.
+- **[Big Hero Academy](https://www.bigherorobotics.com/):** Contributed to the academy website and LMS. [Public course pages](https://www.bigherorobotics.com/courses).
+- **[NASBiotech](https://www.nasbiotech.de/):** Contributed to the biotechnology company website, including product information, services, and contact pages.
+- **[Evaaz Registration](https://github.com/yousefsalah14/EvaazPollFront):** Bilingual registration forms and admin tools for search, date filters, record management, and Excel exports. React, Formik, Yup, ExcelJS.
+- **Food Ordering:** A full-stack ordering project with carts, orders, authentication, and admin workflows. React, TypeScript, NestJS, MySQL, TypeORM, Stripe. [Frontend](https://github.com/yousefsalah14/food-ordering-front) · [Backend](https://github.com/yousefsalah14/food-ordering-backend).
+
+</details>
+
+*Client work includes team contributions. Some source repositories are private; public website links are provided where available.*
+
+## Experience
+
+| Role | Company | Dates |
+| --- | --- | --- |
+| Full Stack Developer | **Digitas ME · Publicis Groupe** | Aug 2026–Present |
+| Full Stack Developer · Part time | StayExpo | Feb–Jul 2026 |
+| Full Stack Developer | Shift Up Solutions | Jan–Jul 2026 |
+| EdTech Developer · Remote | Evaaz | Apr 2024–Dec 2025 |
+| Backend Developer · Remote | Armstrong | Apr–Nov 2025 |
+
+<details>
+<summary><strong>Education, teaching & community</strong></summary>
+
+- **B.Sc. Computer Science**, Helwan University, Faculty of Computers and Artificial Intelligence — 2021–2025; Very Good with Honors.
+- **Coding Instructor, iSchool** — Mar 2024–Jul 2025. Project-based programming and AI training.
+- **IEEE Helwan Student Branch** — Web Volunteer, Director and Webmaster, 2023–2025. Led web and mobile tracks, mentored developers, and judged Modifier 7. Best Technical Director and Best Volunteer awards.
+- **Languages:** Arabic (native), English (very good).
+
+</details>
 
 ---
 
-## 👨‍💻 About Me
-
-- 🚀 **Full-Stack Developer (MERN Stack)** at **Shift Up**
-- 🧠 Backend-focused with **2+ years experience**
-- 🏗️ Interested in **Microservices & System Design**
-- 👨‍🏫 EduTech Developer at **Evaaz**
-- 🎓 B.Sc. in Computer Science – **Helwan University**
-- 📍 Cairo, Egypt 🇪🇬
-
----
-
-## 💭 Quote
-
-> **“Dreams don’t work unless you do.”** 💪
-
----
-
-## 🛠️ Tech Stack
-
-### ⚙️ Backend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark"/>
-</p>
-
-### 🎨 Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-</p>
-
-### 🧠 Architecture & Messaging
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" height="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="48"/>
-</p>
-
-<p align="center">
-  <strong>Microservices</strong> • <strong>System Design</strong> • <strong>Event-Driven Architecture</strong>
-</p>
-
-### 💻 Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp&theme=dark"/>
-</p>
-
-### 🧰 Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark"/>
-</p>
-
----
-
-## 🧠 Engineering Focus
-
-🏗️ **Scalable Backend Architecture**  
-🔀 **Microservices & Distributed Systems**  
-📨 **Message Queues & Event-Driven Design**  
-🔐 **Security (JWT, OAuth, RBAC)**  
-⚡ **Performance & Optimization**  
-🧩 **System Design & Clean Code**
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/yousef-salah12/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:yousefsalah1242003@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
-  </a>
-</p>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer"/>
-</div>
+Have a website, dashboard, or full-stack product in mind?  
+Reach me at **[yousefsalah1242003@gmail.com](mailto:yousefsalah1242003@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/yousef-salah12/)**.
